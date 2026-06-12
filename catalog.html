@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PES Pro Event Solutions Equipment Catalog — Sound systems, LED screens, lighting, stage, special effects, exhibition booths, furniture, and more in Sabah.">
+  <title>Equipment Catalog | PES Pro Event Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+
+  <!-- Splash Screen -->
+  <div class="splash" id="splash">
+    <div class="splash-logo">
+      <div class="splash-icon">PES</div>
+      <div class="splash-text">
+        <span class="splash-name">Pro Event Solutions</span>
+        <span class="splash-tagline">Sabah's Event Specialists</span>
+      </div>
+    </div>
+    <div class="splash-line"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">PES</div>
+        <div class="logo-text">
+          <span class="logo-name">Pro Event Solutions</span>
+          <span class="logo-tagline">Sabah's Event Specialists</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="catalog.html" class="active">Catalog</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="nav-cta">Get a Quote</a>
+      </div>
+      <div class="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <button class="mobile-close" aria-label="Close menu">&#x2715;</button>
+    <a href="catalog.html">Catalog</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html">Get a Quote</a>
+  </div>
+
+  <!-- Hero -->
+  <section class="catalog-hero">
+    <div class="container">
+      <h1>Equipment &amp; Services Catalog</h1>
+      <p>Browse our full range of professional event equipment and services available across Sabah</p>
+    </div>
+  </section>
+
+  <!-- Toolbar -->
+  <div class="catalog-toolbar">
+    <div class="catalog-toolbar-inner">
+      <div class="catalog-search-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" class="catalog-search" id="catalogSearch" placeholder="Search products..." autocomplete="off">
+      </div>
+      <select class="catalog-sort" id="catalogSort">
+        <option value="default">Sort: Default</option>
+        <option value="name-asc">Name: A &rarr; Z</option>
+        <option value="name-desc">Name: Z &rarr; A</option>
+      </select>
+      <div class="catalog-view-btns">
+        <button class="active" id="gridViewBtn" title="Grid view">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+        </button>
+        <button id="listViewBtn" title="List view">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+        </button>
+      </div>
+      <span class="catalog-results-count" id="resultsCount">Showing all items</span>
+    </div>
+  </div>
+
+  <!-- Catalog Layout -->
+  <section class="catalog-section">
+    <div class="catalog-layout">
+
+      <!-- Sidebar -->
+      <aside class="catalog-sidebar">
+        <div class="sidebar-title">Filter by Category</div>
+
+        <div class="filter-group">
+          <div class="filter-item active" data-filter="category" data-value="all">
+            <div class="filter-checkbox"></div>
+            All Products
+            <span class="filter-count">33</span>
+          </div>
+          <div class="filter-item" data-filter="category" data-value="sound">
+            <div class="filter-checkbox"></div>
+            Sound Systems
+            <span class="filter-count">9</span>
+          </div>
+          <div class="filter-item" data-filter="category" data-value="led">
+            <div class="filter-checkbox"></div>
+            LED Screen
+            <span class="filter-count">2</span>
+          </div>
+          <div class="filter-item" data-filter="category" data-value="lighting">
+            <div class="filter-checkbox"></div>
+            Lighting
+            <span class="filter-count">4</span>
+          </div>
+          <div class="filter-item" data-filter="category" data-value="stage">
+            <div class="filter-checkbox"></div>
+            Stage &amp; Backdrop
+            <span class="filter-count">3</span>
+          </div>
+          <div class="filter-item" data-filter="category" data-value="effects">
+            <div class="filter-checkbox"></div>
+            Special Effects
+            <span class="filter-count">2</span>
+          </div>
+          <div class="filter-item" data-filter="category" data-value="exhibition">
+            <div class="filter-checkbox"></div>
+            Exhibition Booth
+            <span class="filter-count">2</span>
+          </div>
+          <div class="filter-item" data-filter="category" data-value="entertainment">
+            <div class="filter-checkbox"></div>
+            Entertainment
+            <span class="filter-count">2</span>
+          </div>
+          <div class="filter-item" data-filter="category" data-value="furniture">
+            <div class="filter-checkbox"></div>
+            Furniture
+            <span class="filter-count">3</span>
+          </div>
+          <div class="filter-item" data-filter="category" data-value="decoration">
+            <div class="filter-checkbox"></div>
+            Decoration
+            <span class="filter-count">2</span>
+          </div>
+          <div class="filter-item" data-filter="category" data-value="crowd">
+            <div class="filter-checkbox"></div>
+            Crowd Control
+            <span class="filter-count">1</span>
+          </div>
+          <div class="filter-item" data-filter="category" data-value="services">
+            <div class="filter-checkbox"></div>
+            Event Services
+            <span class="filter-count">3</span>
+          </div>
+        </div>
+
+        <button class="sidebar-reset" id="resetFilters">Reset Filters</button>
+      </aside>
+
+      <!-- Product Grid -->
+      <main>
+        <div class="product-grid" id="productGrid">
+
+          <!-- ══ LED SCREEN ══ -->
+          <div class="product-card fade-in" data-category="led" data-name="led screen indoor custom size">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge led">LED Screen</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">LED Screen — Indoor (Custom Size)</div>
+              <div class="prod-desc">3m wide x 2m high LED display with multiple size options (3M–8M width). Setup and technician support included.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'LED Screen – Indoor (Custom Size)','LED Screen')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('LED Screen – Indoor')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="led" data-name="led screen welcome arch">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge led">LED Screen</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">LED Screen Welcome Arch</div>
+              <div class="prod-desc">Dual LED screen arch structure for event entrances with custom content display. Eye-catching focal point for any venue entry.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'LED Screen Welcome Arch','LED Screen')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('LED Screen Welcome Arch')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ══ SOUND SYSTEMS ══ -->
+          <div class="product-card fade-in" data-category="sound" data-name="basic pa package">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge sound">Sound</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Basic PA Package</div>
+              <div class="prod-desc">Entry-level system for small gatherings (20–50 pax). Includes powered speaker, mixer, and wired microphone.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Basic PA Package','Sound System')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Basic PA Package')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="sound" data-name="sound system package 1">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge sound">Sound</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Sound System Package 1</div>
+              <div class="prod-desc">Two fullrange speakers, 16-channel mixer, two wireless microphones. Suitable for small to medium indoor functions.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Sound System Package 1','Sound System')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Sound System Package 1')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="sound" data-name="sound system package 2">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge sound">Sound</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Sound System Package 2</div>
+              <div class="prod-desc">Four fullrange speakers, 16-channel mixer, two wireless microphones. Ideal for medium halls and corporate events.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Sound System Package 2','Sound System')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Sound System Package 2')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="sound" data-name="sound system package 3">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge sound">Sound</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Sound System Package 3</div>
+              <div class="prod-desc">Two fullrange speakers + two subwoofers, 16-channel mixer, wireless and dynamic microphones. Great bass punch for larger venues.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Sound System Package 3','Sound System')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Sound System Package 3')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="sound" data-name="sound system package 4">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge sound">Sound</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Sound System Package 4</div>
+              <div class="prod-desc">Four fullrange speakers + two subwoofers, 16-channel mixer, six microphones. Powerful coverage for large ballrooms and outdoor events.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Sound System Package 4','Sound System')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Sound System Package 4')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="sound" data-name="sound system package 5">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge sound">Sound</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Sound System Package 5</div>
+              <div class="prod-desc">Four fullrange speakers + four subwoofers with enhanced mixer and full microphone package. Maximum punch for large-scale events.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Sound System Package 5','Sound System')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Sound System Package 5')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="sound" data-name="standard sound package">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge sound">Sound</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Standard Sound Package</div>
+              <div class="prod-desc">Two 15" powered speakers, two wireless microphones, 8-channel mixer. Technician included. Perfect for seminars and dinners.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Standard Sound Package','Sound System')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Standard Sound Package')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="sound" data-name="premium sound package">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge sound">Sound</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Premium Sound Package</div>
+              <div class="prod-desc">Four powered speakers, two subwoofers, four wireless mics, 16-channel digital mixer. Technician included. For mid-to-large events.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Premium Sound Package','Sound System')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Premium Sound Package')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="sound" data-name="concert festival system line array">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge sound">Sound</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Concert / Festival System</div>
+              <div class="prod-desc">Full line array system with multiple subwoofers, monitor system, and full technical crew. Built for concerts and large outdoor festivals.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Concert / Festival System','Sound System')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Concert / Festival System')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ══ LIGHTING ══ -->
+          <div class="product-card fade-in" data-category="lighting" data-name="basic lighting package">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge lighting">Lighting</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Basic Lighting Package</div>
+              <div class="prod-desc">Four LED par lights with lighting controller, stands, and setup. Ideal for small functions and intimate gatherings.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Basic Lighting Package','Lighting')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Basic Lighting Package')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="lighting" data-name="mood ambience lighting package">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge lighting">Lighting</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Mood &amp; Ambience Package</div>
+              <div class="prod-desc">Eight LED par lights, two moving heads, haze machine, truss system, and operator. Creates stunning atmosphere for dinners and weddings.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Mood &amp; Ambience Package','Lighting')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Mood and Ambience Package')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="lighting" data-name="full stage lighting package">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge lighting">Lighting</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Full Stage Lighting Package</div>
+              <div class="prod-desc">12x LED Par Lights, 4x Moving Heads, 2x Follow Spots with DMX controller and operators. Complete professional stage lighting rig.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Full Stage Lighting Package','Lighting')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Full Stage Lighting Package')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="lighting" data-name="truss structure aluminium">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge lighting">Lighting</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Truss Structure</div>
+              <div class="prod-desc">Aluminium lighting truss structure for rigging lights, screens, and banners. Custom configurations available for any stage size.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Truss Structure','Lighting')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Truss Structure')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ══ STAGE & BACKDROP ══ -->
+          <div class="product-card fade-in" data-category="stage" data-name="custom welcome arch wood">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge stage">Stage</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Custom Welcome Arch (Wood)</div>
+              <div class="prod-desc">Wooden arch structure for event entrances, customizable with flowers, fabric, and decorations. Perfect for weddings and gala dinners.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Custom Welcome Arch (Wood)','Stage &amp; Backdrop')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Custom Welcome Arch Wood')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="stage" data-name="backdrop wood with printing">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge stage">Stage</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Backdrop (Wood with Printing)</div>
+              <div class="prod-desc">Custom printed wooden backdrop for stage backgrounds. Full-colour printing with professional setup included. Tailored to your event theme.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Backdrop (Wood with Printing)','Stage &amp; Backdrop')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Backdrop Wood with Printing')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="stage" data-name="rostrum podium lectern">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge stage">Stage</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Rostrum / Podium</div>
+              <div class="prod-desc">Professional podium with mic holder for speakers and presentations. Polished finish, available in black or wood veneer.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Rostrum / Podium','Stage &amp; Backdrop')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Rostrum / Podium')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ══ SPECIAL EFFECTS ══ -->
+          <div class="product-card fade-in" data-category="effects" data-name="cold spark machine indoor">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge effects">Effects</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Cold Spark Machine</div>
+              <div class="prod-desc">Indoor cold spark fountain effect with operators and powder included. Safe, flameless sparks for stage entrances, cake-cutting, and launches.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Cold Spark Machine','Special Effects')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Cold Spark Machine')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="effects" data-name="launching gimmick confetti">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge effects">Effects</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Launching Gimmick</div>
+              <div class="prod-desc">Button-triggered launch setup with confetti, lights effects, and operator. Dramatic impact for product launches and official ceremony moments.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Launching Gimmick','Special Effects')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Launching Gimmick')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ══ EXHIBITION BOOTH ══ -->
+          <div class="product-card fade-in" data-category="exhibition" data-name="booth 3d design service">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge exhibition">Exhibition</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Booth 3D Design Service</div>
+              <div class="prod-desc">Professional 3D renderings of your exhibition booth concept with two revision rounds. Visualise your booth before build day.</div>
+              <div class="prod-price">Request for Pricing <span>/ per design</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Booth 3D Design Service','Exhibition Booth')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Booth 3D Design Service')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="exhibition" data-name="custom exhibition booth build">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge exhibition">Exhibition</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Custom Exhibition Booth</div>
+              <div class="prod-desc">Fully bespoke booth build with custom graphics and integrated lighting. From 3x3m shell scheme to large island builds. Design-to-delivery.</div>
+              <div class="prod-price">Request for Pricing <span>/ per sqm</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Custom Exhibition Booth','Exhibition Booth')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Custom Exhibition Booth')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ══ ENTERTAINMENT ══ -->
+          <div class="product-card fade-in" data-category="entertainment" data-name="cotton candy machine rental">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge entertainment">Entertainment</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Cotton Candy Machine</div>
+              <div class="prod-desc">Machine rental with sugar supply and operator included. A fun interactive station loved by guests of all ages at roadshows and family events.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Cotton Candy Machine','Entertainment')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Cotton Candy Machine')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="entertainment" data-name="popcorn machine rental">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge entertainment">Entertainment</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Popcorn Machine</div>
+              <div class="prod-desc">Classic popcorn cart with supply and operator included. Adds a fun, aromatic experience to community events, roadshows, and exhibitions.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Popcorn Machine','Entertainment')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Popcorn Machine')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ══ FURNITURE ══ -->
+          <div class="product-card fade-in" data-category="furniture" data-name="tiffany chair clear acrylic">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge furniture">Furniture</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Tiffany Chair</div>
+              <div class="prod-desc">Clear acrylic premium chairs for weddings and upscale events. Elegant, modern look that complements any décor theme.</div>
+              <div class="prod-price">Request for Pricing <span>/ per unit</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Tiffany Chair','Furniture')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Tiffany Chair')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="furniture" data-name="cocktail table high table standing">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge furniture">Furniture</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Cocktail Table (High Table)</div>
+              <div class="prod-desc">Standing-height tables for networking and reception areas. Available with linen cover. Perfect for cocktail receptions and product launches.</div>
+              <div class="prod-price">Request for Pricing <span>/ per unit</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Cocktail Table (High Table)','Furniture')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Cocktail Table High Table')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="furniture" data-name="lounge sofa set vip">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge furniture">Furniture</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Lounge Sofa Set</div>
+              <div class="prod-desc">Two-seater sofas with coffee and side tables for VIP areas. Elegant seating arrangements to elevate your event's hospitality experience.</div>
+              <div class="prod-price">Request for Pricing <span>/ per set</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Lounge Sofa Set','Furniture')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Lounge Sofa Set')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ══ DECORATION ══ -->
+          <div class="product-card fade-in" data-category="decoration" data-name="balloon decoration arch column">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge decoration">Decoration</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Balloon Decoration</div>
+              <div class="prod-desc">Arches, columns, and custom arrangements. Custom colours available to match your event theme. Suitable for all event types.</div>
+              <div class="prod-price">Request for Pricing <span>/ per arrangement</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Balloon Decoration','Decoration')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Balloon Decoration')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="decoration" data-name="neon sign led custom text">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge decoration">Decoration</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Neon Sign (Custom)</div>
+              <div class="prod-desc">LED neon signs with custom text and designs for backdrops and photo walls. Eye-catching focal point for weddings, launches, and gala events.</div>
+              <div class="prod-price">Request for Pricing <span>/ per sign</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Neon Sign (Custom)','Decoration')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Neon Sign Custom')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ══ CROWD CONTROL ══ -->
+          <div class="product-card fade-in" data-category="crowd" data-name="steel barricade crowd control barrier">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge crowd">Crowd Control</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Steel Barricade</div>
+              <div class="prod-desc">Heavy-duty crowd control barriers sold per unit or complete sets. Interlocking steel construction. Essential for concerts, government events, and public gatherings.</div>
+              <div class="prod-price">Request for Pricing <span>/ per unit</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Steel Barricade','Crowd Control')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Steel Barricade')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- ══ EVENT SERVICES ══ -->
+          <div class="product-card fade-in" data-category="services" data-name="event photography professional">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge services">Services</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Event Photography</div>
+              <div class="prod-desc">Professional photographer with edited high-resolution photos and online gallery delivery. Full event coverage from setup to closing ceremony.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Event Photography','Event Services')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Event Photography')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="services" data-name="event videography filming">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge services">Services</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Event Videography</div>
+              <div class="prod-desc">Videographer with edited highlights reel and full event footage. Professional multi-camera coverage for corporate events, weddings, and launches.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Event Videography','Event Services')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Event Videography')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card fade-in" data-category="services" data-name="drone videography 4k aerial">
+            <div class="prod-img">
+              <div class="prod-img-placeholder">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+                <span>Add Photo</span>
+              </div>
+              <span class="prod-badge services">Services</span>
+            </div>
+            <div class="prod-body">
+              <div class="prod-name">Drone Videography</div>
+              <div class="prod-desc">4K aerial footage with licensed pilot and edited highlight clips. Stunning bird's-eye coverage for outdoor events, festivals, and venue showcases.</div>
+              <div class="prod-price">Request for Pricing <span>/ per event</span></div>
+              <div class="prod-actions">
+                <button class="btn-add-inquiry" onclick="addToInquiry(this,'Drone Videography','Event Services')">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Add to Inquiry
+                </button>
+                <button class="btn-view-detail" onclick="viewDetail('Drone Videography')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- No results placeholder -->
+          <div class="catalog-no-results" id="noResults" style="display:none;">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <p>No products match your search.<br>Try a different keyword or reset filters.</p>
+          </div>
+
+        </div><!-- /product-grid -->
+      </main>
+    </div><!-- /catalog-layout -->
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-section">
+    <div class="container cta-content">
+      <h2>Need a Custom Package?</h2>
+      <p>Tell us about your event and we'll build the perfect solution for you.</p>
+      <div class="cta-btns">
+        <a href="contact.html" class="btn btn-white">Request a Quote</a>
+        <a href="https://wa.me/60189023676" class="btn btn-outline-white" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon">PES</div>
+          <div class="logo-text">
+            <span class="logo-name">Pro Event Solutions</span>
+            <span class="logo-tagline">Sabah's Event Specialists</span>
+          </div>
+        </div>
+        <p>Your trusted partner for professional event management, audio visual, staging, exhibitions, manpower, and logistics across Sabah, Malaysia.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://wa.me/60189023676" aria-label="WhatsApp" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalog.html">Catalog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="contact.html">Event Management</a></li>
+          <li><a href="contact.html">Audio Visual</a></li>
+          <li><a href="contact.html">Exhibition Booths</a></li>
+          <li><a href="contact.html">Stage Setup</a></li>
+          <li><a href="contact.html">Manpower Supply</a></li>
+          <li><a href="contact.html">Logistics &amp; Transport</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.59 3.41 2 2 0 0 1 3.56 1.23h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.76a16 16 0 0 0 6.29 6.29l.86-.87a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.91z"/></svg>
+            018 902 3676
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            proeventsolutions88@gmail.com
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Kota Kinabalu, Sabah, Malaysia
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2025 PES Pro Event Solutions. All rights reserved.</span>
+        <span>Kota Kinabalu, Sabah, Malaysia</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/60189023676" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+  </a>
+
+  <!-- Inquiry Basket Float -->
+  <div class="inquiry-basket" id="inquiryBasket">
+    <button class="basket-btn" onclick="togglePanel()" title="View inquiry list">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <span class="basket-count" id="basketCount">0</span>
+    </button>
+  </div>
+
+  <!-- Inquiry Panel Overlay -->
+  <div class="inquiry-panel-overlay" id="panelOverlay" onclick="togglePanel()"></div>
+
+  <!-- Inquiry Panel -->
+  <div class="inquiry-panel" id="inquiryPanel">
+    <div class="panel-header">
+      <h3>Inquiry List</h3>
+      <button class="panel-close" onclick="togglePanel()">&#x2715;</button>
+    </div>
+    <div class="panel-items" id="panelItems">
+      <div class="panel-empty" id="panelEmpty">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:12px;opacity:0.3"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <p>Your inquiry list is empty.<br>Add items from the catalog.</p>
+      </div>
+    </div>
+    <div class="panel-footer">
+      <p>We will contact you with availability and pricing for all selected items.</p>
+      <button class="panel-submit" onclick="submitByEmail()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Send Inquiry by Email
+      </button>
+      <button class="panel-submit-wa" onclick="submitByWhatsApp()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        Send via WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script>
+    // ── Catalog JavaScript ──────────────────────────────────────────
+    const inquiryItems = {};
+
+    const searchInput  = document.getElementById('catalogSearch');
+    const sortSelect   = document.getElementById('catalogSort');
+    const gridViewBtn  = document.getElementById('gridViewBtn');
+    const listViewBtn  = document.getElementById('listViewBtn');
+    const productGrid  = document.getElementById('productGrid');
+    const resultsCount = document.getElementById('resultsCount');
+    const noResults    = document.getElementById('noResults');
+
+    let activeCategory = 'all';
+
+    function applyFilters() {
+      const query = searchInput.value.toLowerCase().trim();
+      const cards  = Array.from(productGrid.querySelectorAll('.product-card'));
+      let visible  = 0;
+      cards.forEach(card => {
+        const matchCat  = activeCategory === 'all' || card.dataset.category === activeCategory;
+        const matchName = !query || card.dataset.name.includes(query);
+        card.style.display = (matchCat && matchName) ? '' : 'none';
+        if (matchCat && matchName) visible++;
+      });
+      noResults.style.display = visible === 0 ? 'block' : 'none';
+      resultsCount.textContent = visible === 1 ? '1 item found' : visible + ' items found';
+    }
+
+    document.querySelectorAll('.filter-item[data-filter="category"]').forEach(item => {
+      item.addEventListener('click', () => {
+        document.querySelectorAll('.filter-item[data-filter="category"]').forEach(i => i.classList.remove('active'));
+        item.classList.add('active');
+        activeCategory = item.dataset.value;
+        applyFilters();
+      });
+    });
+
+    searchInput.addEventListener('input', applyFilters);
+
+    sortSelect.addEventListener('change', () => {
+      const cards = Array.from(productGrid.querySelectorAll('.product-card'));
+      const dir   = sortSelect.value;
+      if (dir === 'name-asc')  cards.sort((a,b) => a.dataset.name.localeCompare(b.dataset.name));
+      if (dir === 'name-desc') cards.sort((a,b) => b.dataset.name.localeCompare(a.dataset.name));
+      cards.forEach(c => productGrid.appendChild(c));
+    });
+
+    document.getElementById('resetFilters').addEventListener('click', () => {
+      searchInput.value = '';
+      activeCategory = 'all';
+      document.querySelectorAll('.filter-item[data-filter="category"]').forEach(i => i.classList.remove('active'));
+      document.querySelector('.filter-item[data-value="all"]').classList.add('active');
+      applyFilters();
+    });
+
+    gridViewBtn.addEventListener('click', () => {
+      productGrid.classList.remove('list-view');
+      gridViewBtn.classList.add('active');
+      listViewBtn.classList.remove('active');
+    });
+    listViewBtn.addEventListener('click', () => {
+      productGrid.classList.add('list-view');
+      listViewBtn.classList.add('active');
+      gridViewBtn.classList.remove('active');
+    });
+
+    applyFilters();
+
+    // ── Inquiry Basket ──────────────────────────────────────────────
+    function addToInquiry(btn, name, category) {
+      if (inquiryItems[name]) {
+        inquiryItems[name].qty++;
+      } else {
+        inquiryItems[name] = { name, category, qty: 1 };
+      }
+      btn.classList.add('added');
+      btn.innerHTML = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Added';
+      updateBasket();
+    }
+
+    function updateBasket() {
+      const total = Object.values(inquiryItems).reduce((s,i) => s + i.qty, 0);
+      const countEl = document.getElementById('basketCount');
+      countEl.textContent = total;
+      countEl.classList.toggle('visible', total > 0);
+      renderPanel();
+    }
+
+    function renderPanel() {
+      const container = document.getElementById('panelItems');
+      const empty     = document.getElementById('panelEmpty');
+      const items     = Object.values(inquiryItems);
+      empty.style.display = items.length === 0 ? 'block' : 'none';
+      container.querySelectorAll('.inquiry-item').forEach(el => el.remove());
+      items.forEach(item => {
+        const div = document.createElement('div');
+        div.className = 'inquiry-item';
+        div.innerHTML = `
+          <div class="inq-thumb">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+          </div>
+          <div class="inq-info">
+            <div class="inq-name">${item.name}</div>
+            <div class="inq-category">${item.category}</div>
+            <div class="inq-qty">
+              <button onclick="changeQty('${item.name}',-1)">&#8722;</button>
+              <span>${item.qty}</span>
+              <button onclick="changeQty('${item.name}',1)">+</button>
+            </div>
+          </div>
+          <button class="inq-remove" onclick="removeItem('${item.name}')" title="Remove">&#x2715;</button>
+        `;
+        container.appendChild(div);
+      });
+    }
+
+    function changeQty(name, delta) {
+      if (!inquiryItems[name]) return;
+      inquiryItems[name].qty += delta;
+      if (inquiryItems[name].qty <= 0) delete inquiryItems[name];
+      updateBasket();
+    }
+
+    function removeItem(name) {
+      delete inquiryItems[name];
+      updateBasket();
+    }
+
+    function togglePanel() {
+      document.getElementById('inquiryPanel').classList.toggle('open');
+      document.getElementById('panelOverlay').classList.toggle('open');
+    }
+
+    function submitByEmail() {
+      const items = Object.values(inquiryItems);
+      if (!items.length) { alert('Please add items to your inquiry list first.'); return; }
+      const body = items.map(i => `- ${i.name} (x${i.qty})`).join('%0A');
+      window.location.href = `mailto:proeventsolutions88@gmail.com?subject=Equipment%20Inquiry%20-%20PES&body=Hi%20PES%20Team%2C%0A%0AI%20would%20like%20to%20inquire%20about%20the%20following%3A%0A%0A${body}%0A%0APlease%20provide%20availability%20and%20pricing.%0A%0AThank%20you.`;
+    }
+
+    function submitByWhatsApp() {
+      const items = Object.values(inquiryItems);
+      if (!items.length) { alert('Please add items to your inquiry list first.'); return; }
+      const list = items.map(i => `%E2%80%A2 ${encodeURIComponent(i.name)} (x${i.qty})`).join('%0A');
+      window.open(`https://wa.me/60189023676?text=Hi%20PES%20Team%2C%20I%20would%20like%20to%20inquire%20about%20the%20following%3A%0A%0A${list}%0A%0APlease%20provide%20availability%20and%20pricing.%20Thank%20you.`, '_blank');
+    }
+
+    function viewDetail(name) {
+      window.open(`https://wa.me/60189023676?text=Hi%20PES%20Team%2C%20I%20would%20like%20to%20know%20more%20about%20${encodeURIComponent(name)}.%20Please%20provide%20details%20and%20pricing.%20Thank%20you.`, '_blank');
+    }
+  </script>
+</body>
+</html>
